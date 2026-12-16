@@ -23,6 +23,12 @@ Dieses Archiv ist zunächst ein Datenarchiv, kein vollständig reproduzierbares 
 
 Markus Bach: *Beyond the Calendar — Die Wissenschaft besserer Terminplanung*. Vierteilige Artikelserie, 2026. Bitte bei Zitaten die konkrete Artikelnummer und die verwendete Archivversion angeben.
 
-## Nutzung
+## Lizenz
 
-Die öffentliche Bereitstellung und die Lizenzierung der Daten und Grafiken werden vom Autor festgelegt. Eine Lizenz wurde nicht automatisch vergeben.
+Die in diesem Repository bereitgestellten Versuchsdaten, mathematischen Referenzlösungen, wissenschaftlichen Abbildungen und methodischen Dokumentationen stehen, soweit entsprechende Rechte bestehen, unter der Lizenz [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Der vollständige Lizenztext befindet sich in der Datei [LICENSE](LICENSE).
+
+Die Lizenz erstreckt sich nicht auf den Quellcode von Time Planner, MB Rahmen, die verlinkten Medium-Artikel oder andere außerhalb dieses Repositorys veröffentlichte Materialien.
+
+Die Versuchsdaten beruhen auf synthetischen Modellen und sind nicht klinisch validiert.
+
+**Empfohlene Quellenangabe:** Dr. Markus Bach, *Beyond the Calendar – Supplementary Material*, GitHub, CC BY 4.0. Bitte die verwendete Archivversion und gegebenenfalls vorgenommene Änderungen angeben.

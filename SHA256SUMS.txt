@@ -1,0 +1,7 @@
+e82957a791dc51a338fe4e2aa7a4f6c7c0a29039642a5b6f967e9d2eb1a24b98  01-good-enough/benchmark-v0.7.5.json
+d9ea5c4c0e3cc845df2a9a2f04caad71a9b41c0e223ac3b5d3d6ec3cbfd2200c  01-good-enough/historical-reference-6-jobs.json
+5370459a70324b7cf965192a47a8c25eaf69c523ae8717906bea339023ddb8bc  02-trade-off/trade-off-article-v0.7.7.json
+2ce0ed40f2821610825b7caa0b7a163e39fba93a0cf6a38d96e31be0186b5056  02-trade-off/trade-off-reference-18-complete.json
+2696cd73df6a16aca85f0b2d25d38008b4f67c0658dfe391ded085933cd713b5  03-bottleneck/bottleneck-article-v0.7.8.2.json
+9347bb71a0223c6411b302afa2ec8d2d5fc0d1c2657a245d0d42f89ec9ea23d4  03-bottleneck/bottleneck-exact-reference-48.json
+cb3fa908b389ada9bab8109132d0a1e904325bd4e66cead2c829e0a7b334f0a2  04-resilience/resilience-article-v0.7.9.json

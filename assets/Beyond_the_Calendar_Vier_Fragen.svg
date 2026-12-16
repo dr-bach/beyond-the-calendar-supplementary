@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1060" viewBox="0 0 1440 1060">
+<rect width="1440" height="1060" fill="#ffffff"/>
+<g font-family="Lato, sans-serif">
+<text x="80" y="78" font-size="27" letter-spacing="3" font-weight="700" fill="#007d83">BEYOND THE CALENDAR</text>
+<text x="80" y="137" font-size="46" font-weight="700" fill="#233943">Vier Fragen für bessere Entscheidungen</text>
+<line x1="124" y1="222" x2="124" y2="876" stroke="#b6d6d6" stroke-width="4"/>
+<circle cx="124" cy="224" r="42" stroke="#007d83" stroke-width="3" fill="white"/>
+<text x="124" y="235" text-anchor="middle" font-size="32" font-weight="700" fill="#007d83">01</text>
+<text x="205" y="212" font-size="24" letter-spacing="1.7" font-weight="700" fill="#007d83">SUCHAUFWAND</text>
+<text x="205" y="260" font-size="37" font-weight="700" fill="#233943">Wann genügt uns ein Ergebnis?</text>
+<text x="205" y="310" font-size="29" fill="#52656e">Nicht jede mögliche Verbesserung rechtfertigt weitere Suche.</text>
+<circle cx="124" cy="435" r="42" stroke="#007d83" stroke-width="3" fill="white"/>
+<text x="124" y="446" text-anchor="middle" font-size="32" font-weight="700" fill="#007d83">02</text>
+<text x="205" y="423" font-size="24" letter-spacing="1.7" font-weight="700" fill="#007d83">ZIELSETZUNG</text>
+<text x="205" y="471" font-size="37" font-weight="700" fill="#233943">Was verstehen wir unter einer Verbesserung?</text>
+<text x="205" y="521" font-size="29" fill="#52656e">Ein mathematisches Optimum ist immer relativ</text>
+<text x="205" y="555" font-size="29" fill="#52656e">zu den gewählten Zielen.</text>
+<circle cx="124" cy="646" r="42" stroke="#007d83" stroke-width="3" fill="white"/>
+<text x="124" y="657" text-anchor="middle" font-size="32" font-weight="700" fill="#007d83">03</text>
+<text x="205" y="634" font-size="24" letter-spacing="1.7" font-weight="700" fill="#007d83">SYSTEMLEISTUNG</text>
+<text x="205" y="682" font-size="37" font-weight="700" fill="#233943">Was begrenzt das erreichbare Ergebnis?</text>
+<text x="205" y="732" font-size="29" fill="#52656e">Lokale Auslastung ist nicht mit der Leistung</text>
+<text x="205" y="766" font-size="29" fill="#52656e">des Gesamtsystems gleichzusetzen.</text>
+<circle cx="124" cy="857" r="42" stroke="#007d83" stroke-width="3" fill="white"/>
+<text x="124" y="868" text-anchor="middle" font-size="32" font-weight="700" fill="#007d83">04</text>
+<text x="205" y="845" font-size="24" letter-spacing="1.7" font-weight="700" fill="#007d83">ZUVERLÄSSIGKEIT</text>
+<text x="205" y="893" font-size="37" font-weight="700" fill="#233943">Wie gut funktioniert unsere Lösung,</text>
+<text x="205" y="937" font-size="37" font-weight="700" fill="#233943">wenn unsere Annahmen nicht zutreffen?</text>
+<text x="205" y="987" font-size="29" fill="#52656e">Reserven und Anpassungsregeln sind Bestandteil</text>
+<text x="205" y="1021" font-size="29" fill="#52656e">einer guten Planung.</text>
+</g>
+</svg>

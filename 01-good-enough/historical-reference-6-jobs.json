@@ -1,0 +1,2503 @@
+{
+  "scenario": {
+    "id": "therapy-v1-hard",
+    "name": "Therapiezentrum \u00b7 Konkurrierende Zeitfenster",
+    "template": "resource",
+    "horizon": 1020,
+    "step": 15,
+    "origin": 0,
+    "activities": [
+      {
+        "id": "A01",
+        "name": "Auftrag 01",
+        "duration": 45,
+        "earliest": 480,
+        "latest": 1020,
+        "priority": 1,
+        "resources": [],
+        "windows": [
+          [
+            480,
+            720
+          ]
+        ],
+        "dependencies": [],
+        "fixed": true,
+        "fixed_start": 480,
+        "overtime": false,
+        "groups": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        ],
+        "skills": {
+          "a": [
+            "advanced"
+          ],
+          "b": [
+            "advanced"
+          ],
+          "p1": [
+            "advanced"
+          ],
+          "p2": [
+            "advanced"
+          ],
+          "p3": [
+            "advanced"
+          ]
+        },
+        "preferred": [
+          [
+            480,
+            720
+          ]
+        ]
+      },
+      {
+        "id": "A02",
+        "name": "Auftrag 02",
+        "duration": 15,
+        "earliest": 480,
+        "latest": 1020,
+        "priority": 2,
+        "resources": [],
+        "windows": [
+          [
+            480,
+            720
+          ],
+          [
+            780,
+            1020
+          ]
+        ],
+        "dependencies": [],
+        "fixed": false,
+        "fixed_start": null,
+        "overtime": true,
+        "groups": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        ],
+        "skills": {},
+        "preferred": [
+          [
+            780,
+            1020
+          ]
+        ]
+      },
+      {
+        "id": "A03",
+        "name": "Auftrag 03",
+        "duration": 30,
+        "earliest": 480,
+        "latest": 1020,
+        "priority": 3,
+        "resources": [],
+        "windows": [
+          [
+            480,
+            720
+          ],
+          [
+            780,
+            1020
+          ]
+        ],
+        "dependencies": [],
+        "fixed": false,
+        "fixed_start": null,
+        "overtime": true,
+        "groups": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        ],
+        "skills": {},
+        "preferred": [
+          [
+            480,
+            720
+          ]
+        ]
+      },
+      {
+        "id": "A04",
+        "name": "Auftrag 04",
+        "duration": 15,
+        "earliest": 480,
+        "latest": 1020,
+        "priority": 1,
+        "resources": [],
+        "windows": [
+          [
+            480,
+            720
+          ]
+        ],
+        "dependencies": [],
+        "fixed": false,
+        "fixed_start": null,
+        "overtime": false,
+        "groups": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        ],
+        "skills": {},
+        "preferred": [
+          [
+            780,
+            1020
+          ]
+        ]
+      },
+      {
+        "id": "A05",
+        "name": "Auftrag 05",
+        "duration": 45,
+        "earliest": 480,
+        "latest": 1020,
+        "priority": 2,
+        "resources": [],
+        "windows": [
+          [
+            480,
+            720
+          ],
+          [
+            780,
+            1020
+          ]
+        ],
+        "dependencies": [],
+        "fixed": false,
+        "fixed_start": null,
+        "overtime": true,
+        "groups": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        ],
+        "skills": {
+          "a": [
+            "advanced"
+          ],
+          "b": [
+            "advanced"
+          ],
+          "p1": [
+            "advanced"
+          ],
+          "p2": [
+            "advanced"
+          ],
+          "p3": [
+            "advanced"
+          ]
+        },
+        "preferred": [
+          [
+            480,
+            720
+          ]
+        ]
+      },
+      {
+        "id": "A06",
+        "name": "Auftrag 06",
+        "duration": 15,
+        "earliest": 480,
+        "latest": 1020,
+        "priority": 3,
+        "resources": [],
+        "windows": [
+          [
+            480,
+            720
+          ],
+          [
+            780,
+            1020
+          ]
+        ],
+        "dependencies": [],
+        "fixed": false,
+        "fixed_start": null,
+        "overtime": true,
+        "groups": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        ],
+        "skills": {},
+        "preferred": [
+          [
+            780,
+            1020
+          ]
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "id": "a",
+        "name": "Ger\u00e4t A",
+        "kind": "device",
+        "capacity": 1,
+        "availability": [
+          [
+            480,
+            720
+          ],
+          [
+            780,
+            1020
+          ]
+        ],
+        "qualifications": [
+          "advanced"
+        ],
+        "overtime": true
+      },
+      {
+        "id": "b",
+        "name": "Ger\u00e4t B",
+        "kind": "device",
+        "capacity": 1,
+        "availability": [
+          [
+            480,
+            675
+          ],
+          [
+            780,
+            1020
+          ]
+        ],
+        "qualifications": [],
+        "overtime": true
+      },
+      {
+        "id": "p1",
+        "name": "Personal 1",
+        "kind": "person",
+        "capacity": 1,
+        "availability": [
+          [
+            480,
+            720
+          ],
+          [
+            780,
+            1020
+          ]
+        ],
+        "qualifications": [
+          "advanced"
+        ],
+        "overtime": true
+      },
+      {
+        "id": "p2",
+        "name": "Personal 2",
+        "kind": "person",
+        "capacity": 1,
+        "availability": [
+          [
+            480,
+            720
+          ],
+          [
+            780,
+            1020
+          ]
+        ],
+        "qualifications": [],
+        "overtime": true
+      },
+      {
+        "id": "p3",
+        "name": "Personal 3",
+        "kind": "person",
+        "capacity": 1,
+        "availability": [
+          [
+            540,
+            720
+          ],
+          [
+            780,
+            960
+          ]
+        ],
+        "qualifications": [
+          "advanced"
+        ],
+        "overtime": false
+      }
+    ]
+  },
+  "historical_benchmark_6_300ms": [
+    {
+      "algorithm": "greedy",
+      "seed": 42,
+      "limit": 8000,
+      "seconds": 0.3,
+      "states": 54,
+      "status": "feasible",
+      "errors": [],
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          525,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A04": [
+          480,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A03": [
+          495,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A06": [
+          525,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A02": [
+          540,
+          [
+            "b",
+            "p2"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 50.0,
+        "idle": 0,
+        "makespan": 90,
+        "waiting": 165,
+        "imbalance": 18.75,
+        "wishes": 3,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.5,
+          "idle": 1,
+          "makespan": 0.9117647058823529,
+          "waiting": 0.9730392156862745,
+          "imbalance": 0.8125
+        },
+        "score": 70.58823529411765
+      },
+      "trace": [
+        [
+          0.0010443940000186558,
+          70.58823529411765,
+          6,
+          6,
+          12
+        ]
+      ],
+      "first": 0.0010443940000186558,
+      "target_time": null,
+      "missing": [],
+      "unscheduled": [],
+      "elapsed": 0.0011424029999034246,
+      "deficit": null,
+      "valid_plan": true,
+      "missing_optional": [],
+      "size": 6
+    },
+    {
+      "algorithm": "randomized",
+      "seed": 42,
+      "limit": 8000,
+      "seconds": 0.3,
+      "states": 35,
+      "status": "feasible",
+      "errors": [],
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          585,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          570,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A03": [
+          555,
+          [
+            "b",
+            "p3"
+          ]
+        ],
+        "A06": [
+          870,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A02": [
+          945,
+          [
+            "a",
+            "p3"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 16.666666666666668,
+        "idle": 210,
+        "makespan": 480,
+        "waiting": 1125,
+        "imbalance": 29.166666666666668,
+        "wishes": 5,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.8333333333333333,
+          "idle": 0.9060402684563759,
+          "makespan": 0.5294117647058824,
+          "waiting": 0.8161764705882353,
+          "imbalance": 0.7083333333333333
+        },
+        "score": 68.13725490196079
+      },
+      "trace": [
+        [
+          0.0011094389999470877,
+          64.95098039215685,
+          6,
+          6,
+          12
+        ],
+        [
+          0.001887414000066201,
+          68.13725490196079,
+          6,
+          6,
+          12
+        ]
+      ],
+      "first": 0.0011094389999470877,
+      "target_time": null,
+      "missing": [],
+      "unscheduled": [],
+      "elapsed": 0.002248362000045745,
+      "deficit": null,
+      "valid_plan": true,
+      "missing_optional": [],
+      "size": 6
+    },
+    {
+      "algorithm": "backtracking",
+      "seed": 42,
+      "limit": 8000,
+      "seconds": 0.3,
+      "states": 8000,
+      "status": "limit",
+      "errors": [],
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          525,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A04": [
+          480,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A03": [
+          495,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A06": [
+          525,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A02": [
+          540,
+          [
+            "b",
+            "p2"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 50.0,
+        "idle": 0,
+        "makespan": 90,
+        "waiting": 165,
+        "imbalance": 18.75,
+        "wishes": 3,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.5,
+          "idle": 1,
+          "makespan": 0.9117647058823529,
+          "waiting": 0.9730392156862745,
+          "imbalance": 0.8125
+        },
+        "score": 70.58823529411765
+      },
+      "trace": [
+        [
+          0.001156773000047906,
+          56.12745098039216,
+          1,
+          1,
+          1
+        ],
+        [
+          0.002027280999982395,
+          62.25490196078431,
+          2,
+          2,
+          3
+        ],
+        [
+          0.00272152599995934,
+          62.25490196078431,
+          3,
+          3,
+          4
+        ],
+        [
+          0.003435438999986218,
+          70.58823529411765,
+          4,
+          4,
+          7
+        ],
+        [
+          0.0038347990000602294,
+          70.58823529411765,
+          5,
+          5,
+          10
+        ],
+        [
+          0.004069948000051227,
+          70.58823529411765,
+          6,
+          6,
+          12
+        ]
+      ],
+      "first": 0.004069948000051227,
+      "target_time": null,
+      "missing": [],
+      "unscheduled": [],
+      "elapsed": 0.2523352020000402,
+      "deficit": null,
+      "valid_plan": true,
+      "missing_optional": [],
+      "size": 6
+    },
+    {
+      "algorithm": "local",
+      "seed": 42,
+      "limit": 8000,
+      "seconds": 0.3,
+      "states": 674,
+      "status": "feasible",
+      "errors": [],
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          525,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A04": [
+          480,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A03": [
+          495,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A06": [
+          525,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A02": [
+          540,
+          [
+            "b",
+            "p2"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 50.0,
+        "idle": 0,
+        "makespan": 90,
+        "waiting": 165,
+        "imbalance": 18.75,
+        "wishes": 3,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.5,
+          "idle": 1,
+          "makespan": 0.9117647058823529,
+          "waiting": 0.9730392156862745,
+          "imbalance": 0.8125
+        },
+        "score": 70.58823529411765
+      },
+      "trace": [
+        [
+          0.0010344039999381494,
+          70.58823529411765,
+          6,
+          6,
+          12
+        ]
+      ],
+      "first": 0.0010344039999381494,
+      "target_time": null,
+      "missing": [],
+      "unscheduled": [],
+      "elapsed": 0.03341894899995168,
+      "deficit": null,
+      "valid_plan": true,
+      "missing_optional": [],
+      "size": 6
+    },
+    {
+      "algorithm": "hybrid",
+      "seed": 42,
+      "limit": 8000,
+      "seconds": 0.3,
+      "states": 8000,
+      "status": "limit",
+      "errors": [],
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          525,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A04": [
+          480,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A03": [
+          495,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A06": [
+          525,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A02": [
+          540,
+          [
+            "b",
+            "p2"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 50.0,
+        "idle": 0,
+        "makespan": 90,
+        "waiting": 165,
+        "imbalance": 18.75,
+        "wishes": 3,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.5,
+          "idle": 1,
+          "makespan": 0.9117647058823529,
+          "waiting": 0.9730392156862745,
+          "imbalance": 0.8125
+        },
+        "score": 70.58823529411765
+      },
+      "trace": [
+        [
+          0.001148265999972864,
+          70.58823529411765,
+          6,
+          6,
+          12
+        ]
+      ],
+      "first": 0.001148265999972864,
+      "target_time": null,
+      "missing": [],
+      "unscheduled": [],
+      "elapsed": 0.25664265199998226,
+      "initial_metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 50.0,
+        "idle": 0,
+        "makespan": 90,
+        "waiting": 165,
+        "imbalance": 18.75,
+        "wishes": 3,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.5,
+          "idle": 1,
+          "makespan": 0.9117647058823529,
+          "waiting": 0.9730392156862745,
+          "imbalance": 0.8125
+        },
+        "score": 70.58823529411765
+      },
+      "deficit": null,
+      "valid_plan": true,
+      "missing_optional": [],
+      "size": 6
+    }
+  ],
+  "reference_score": 76.22549019607844,
+  "reference_plan": {
+    "A01": [
+      480,
+      [
+        "a",
+        "p1"
+      ]
+    ],
+    "A05": [
+      600,
+      [
+        "a",
+        "p3"
+      ]
+    ],
+    "A04": [
+      675,
+      [
+        "a",
+        "p2"
+      ]
+    ],
+    "A03": [
+      630,
+      [
+        "b",
+        "p1"
+      ]
+    ],
+    "A06": [
+      780,
+      [
+        "b",
+        "p1"
+      ]
+    ],
+    "A02": [
+      780,
+      [
+        "a",
+        "p3"
+      ]
+    ]
+  },
+  "reference_proof": "At most five preferences can be fulfilled, any afternoon plan spans at least 315 min, morning-only plans fulfill at most three preferences. A validated plan attains five preferences and 315 min.",
+  "randomized_restarts": [
+    {
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          810,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          495,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A03": [
+          600,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A06": [
+          795,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A02": [
+          780,
+          [
+            "b",
+            "p1"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 33.333333333333336,
+        "idle": 180,
+        "makespan": 375,
+        "waiting": 1080,
+        "imbalance": 6.25,
+        "wishes": 4,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.6666666666666666,
+          "idle": 0.9194630872483222,
+          "makespan": 0.6323529411764706,
+          "waiting": 0.8235294117647058,
+          "imbalance": 0.9375
+        },
+        "score": 64.95098039215685
+      },
+      "states": 7,
+      "status": "feasible",
+      "elapsed": 0.0050081320000572305,
+      "restarts": 1
+    },
+    {
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          810,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          495,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A03": [
+          600,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A06": [
+          795,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A02": [
+          780,
+          [
+            "b",
+            "p1"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 33.333333333333336,
+        "idle": 180,
+        "makespan": 375,
+        "waiting": 1080,
+        "imbalance": 6.25,
+        "wishes": 4,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.6666666666666666,
+          "idle": 0.9194630872483222,
+          "makespan": 0.6323529411764706,
+          "waiting": 0.8235294117647058,
+          "imbalance": 0.9375
+        },
+        "score": 64.95098039215685
+      },
+      "states": 13,
+      "status": "feasible",
+      "elapsed": 0.06232500199985225,
+      "restarts": 2
+    },
+    {
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          810,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          495,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A03": [
+          600,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A06": [
+          795,
+          [
+            "b",
+            "p2"
+          ]
+        ],
+        "A02": [
+          780,
+          [
+            "b",
+            "p1"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 33.333333333333336,
+        "idle": 180,
+        "makespan": 375,
+        "waiting": 1080,
+        "imbalance": 6.25,
+        "wishes": 4,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.6666666666666666,
+          "idle": 0.9194630872483222,
+          "makespan": 0.6323529411764706,
+          "waiting": 0.8235294117647058,
+          "imbalance": 0.9375
+        },
+        "score": 64.95098039215685
+      },
+      "states": 21,
+      "status": "feasible",
+      "elapsed": 0.0022831150004094525,
+      "restarts": 3
+    },
+    {
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          585,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          570,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A03": [
+          555,
+          [
+            "b",
+            "p3"
+          ]
+        ],
+        "A06": [
+          870,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A02": [
+          945,
+          [
+            "a",
+            "p3"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 16.666666666666668,
+        "idle": 210,
+        "makespan": 480,
+        "waiting": 1125,
+        "imbalance": 29.166666666666668,
+        "wishes": 5,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.8333333333333333,
+          "idle": 0.9060402684563759,
+          "makespan": 0.5294117647058824,
+          "waiting": 0.8161764705882353,
+          "imbalance": 0.7083333333333333
+        },
+        "score": 68.13725490196079
+      },
+      "states": 29,
+      "status": "feasible",
+      "elapsed": 0.002583486000276025,
+      "restarts": 4
+    },
+    {
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          585,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          570,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A03": [
+          555,
+          [
+            "b",
+            "p3"
+          ]
+        ],
+        "A06": [
+          870,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A02": [
+          945,
+          [
+            "a",
+            "p3"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 16.666666666666668,
+        "idle": 210,
+        "makespan": 480,
+        "waiting": 1125,
+        "imbalance": 29.166666666666668,
+        "wishes": 5,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.8333333333333333,
+          "idle": 0.9060402684563759,
+          "makespan": 0.5294117647058824,
+          "waiting": 0.8161764705882353,
+          "imbalance": 0.7083333333333333
+        },
+        "score": 68.13725490196079
+      },
+      "states": 35,
+      "status": "feasible",
+      "elapsed": 0.0028407489999153768,
+      "restarts": 5
+    },
+    {
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          585,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          570,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A03": [
+          555,
+          [
+            "b",
+            "p3"
+          ]
+        ],
+        "A06": [
+          870,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A02": [
+          945,
+          [
+            "a",
+            "p3"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 16.666666666666668,
+        "idle": 210,
+        "makespan": 480,
+        "waiting": 1125,
+        "imbalance": 29.166666666666668,
+        "wishes": 5,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.8333333333333333,
+          "idle": 0.9060402684563759,
+          "makespan": 0.5294117647058824,
+          "waiting": 0.8161764705882353,
+          "imbalance": 0.7083333333333333
+        },
+        "score": 68.13725490196079
+      },
+      "states": 42,
+      "status": "feasible",
+      "elapsed": 0.002974259999973583,
+      "restarts": 6
+    },
+    {
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          585,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          570,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A03": [
+          555,
+          [
+            "b",
+            "p3"
+          ]
+        ],
+        "A06": [
+          870,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A02": [
+          945,
+          [
+            "a",
+            "p3"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 16.666666666666668,
+        "idle": 210,
+        "makespan": 480,
+        "waiting": 1125,
+        "imbalance": 29.166666666666668,
+        "wishes": 5,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.8333333333333333,
+          "idle": 0.9060402684563759,
+          "makespan": 0.5294117647058824,
+          "waiting": 0.8161764705882353,
+          "imbalance": 0.7083333333333333
+        },
+        "score": 68.13725490196079
+      },
+      "states": 51,
+      "status": "feasible",
+      "elapsed": 0.0029558390001511725,
+      "restarts": 7
+    },
+    {
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          585,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          570,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A03": [
+          555,
+          [
+            "b",
+            "p3"
+          ]
+        ],
+        "A06": [
+          870,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A02": [
+          945,
+          [
+            "a",
+            "p3"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 16.666666666666668,
+        "idle": 210,
+        "makespan": 480,
+        "waiting": 1125,
+        "imbalance": 29.166666666666668,
+        "wishes": 5,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.8333333333333333,
+          "idle": 0.9060402684563759,
+          "makespan": 0.5294117647058824,
+          "waiting": 0.8161764705882353,
+          "imbalance": 0.7083333333333333
+        },
+        "score": 68.13725490196079
+      },
+      "states": 59,
+      "status": "feasible",
+      "elapsed": 0.004373451999981626,
+      "restarts": 8
+    },
+    {
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          600,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          675,
+          [
+            "a",
+            "p2"
+          ]
+        ],
+        "A03": [
+          630,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A06": [
+          780,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A02": [
+          780,
+          [
+            "a",
+            "p3"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 16.666666666666668,
+        "idle": 210,
+        "makespan": 315,
+        "waiting": 1065,
+        "imbalance": 21.875,
+        "wishes": 5,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.8333333333333333,
+          "idle": 0.9060402684563759,
+          "makespan": 0.6911764705882353,
+          "waiting": 0.8259803921568627,
+          "imbalance": 0.78125
+        },
+        "score": 76.22549019607843
+      },
+      "states": 67,
+      "status": "feasible",
+      "elapsed": 0.003765863999888097,
+      "restarts": 9
+    },
+    {
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          600,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          675,
+          [
+            "a",
+            "p2"
+          ]
+        ],
+        "A03": [
+          630,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A06": [
+          780,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A02": [
+          780,
+          [
+            "a",
+            "p3"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 16.666666666666668,
+        "idle": 210,
+        "makespan": 315,
+        "waiting": 1065,
+        "imbalance": 21.875,
+        "wishes": 5,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.8333333333333333,
+          "idle": 0.9060402684563759,
+          "makespan": 0.6911764705882353,
+          "waiting": 0.8259803921568627,
+          "imbalance": 0.78125
+        },
+        "score": 76.22549019607843
+      },
+      "states": 74,
+      "status": "feasible",
+      "elapsed": 0.00387571500004924,
+      "restarts": 10
+    },
+    {
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          600,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          675,
+          [
+            "a",
+            "p2"
+          ]
+        ],
+        "A03": [
+          630,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A06": [
+          780,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A02": [
+          780,
+          [
+            "a",
+            "p3"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 16.666666666666668,
+        "idle": 210,
+        "makespan": 315,
+        "waiting": 1065,
+        "imbalance": 21.875,
+        "wishes": 5,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.8333333333333333,
+          "idle": 0.9060402684563759,
+          "makespan": 0.6911764705882353,
+          "waiting": 0.8259803921568627,
+          "imbalance": 0.78125
+        },
+        "score": 76.22549019607843
+      },
+      "states": 81,
+      "status": "feasible",
+      "elapsed": 0.004108465000172146,
+      "restarts": 11
+    },
+    {
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          600,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          675,
+          [
+            "a",
+            "p2"
+          ]
+        ],
+        "A03": [
+          630,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A06": [
+          780,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A02": [
+          780,
+          [
+            "a",
+            "p3"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 16.666666666666668,
+        "idle": 210,
+        "makespan": 315,
+        "waiting": 1065,
+        "imbalance": 21.875,
+        "wishes": 5,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.8333333333333333,
+          "idle": 0.9060402684563759,
+          "makespan": 0.6911764705882353,
+          "waiting": 0.8259803921568627,
+          "imbalance": 0.78125
+        },
+        "score": 76.22549019607843
+      },
+      "states": 89,
+      "status": "feasible",
+      "elapsed": 0.004126457999973354,
+      "restarts": 12
+    },
+    {
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          600,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          675,
+          [
+            "a",
+            "p2"
+          ]
+        ],
+        "A03": [
+          630,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A06": [
+          780,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A02": [
+          780,
+          [
+            "a",
+            "p3"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 16.666666666666668,
+        "idle": 210,
+        "makespan": 315,
+        "waiting": 1065,
+        "imbalance": 21.875,
+        "wishes": 5,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.8333333333333333,
+          "idle": 0.9060402684563759,
+          "makespan": 0.6911764705882353,
+          "waiting": 0.8259803921568627,
+          "imbalance": 0.78125
+        },
+        "score": 76.22549019607843
+      },
+      "states": 98,
+      "status": "feasible",
+      "elapsed": 0.004588113999943744,
+      "restarts": 13
+    },
+    {
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          600,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          675,
+          [
+            "a",
+            "p2"
+          ]
+        ],
+        "A03": [
+          630,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A06": [
+          780,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A02": [
+          780,
+          [
+            "a",
+            "p3"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 16.666666666666668,
+        "idle": 210,
+        "makespan": 315,
+        "waiting": 1065,
+        "imbalance": 21.875,
+        "wishes": 5,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.8333333333333333,
+          "idle": 0.9060402684563759,
+          "makespan": 0.6911764705882353,
+          "waiting": 0.8259803921568627,
+          "imbalance": 0.78125
+        },
+        "score": 76.22549019607843
+      },
+      "states": 105,
+      "status": "feasible",
+      "elapsed": 0.005081902999791055,
+      "restarts": 14
+    },
+    {
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          600,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          675,
+          [
+            "a",
+            "p2"
+          ]
+        ],
+        "A03": [
+          630,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A06": [
+          780,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A02": [
+          780,
+          [
+            "a",
+            "p3"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 16.666666666666668,
+        "idle": 210,
+        "makespan": 315,
+        "waiting": 1065,
+        "imbalance": 21.875,
+        "wishes": 5,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.8333333333333333,
+          "idle": 0.9060402684563759,
+          "makespan": 0.6911764705882353,
+          "waiting": 0.8259803921568627,
+          "imbalance": 0.78125
+        },
+        "score": 76.22549019607843
+      },
+      "states": 112,
+      "status": "feasible",
+      "elapsed": 0.005673932999798126,
+      "restarts": 15
+    },
+    {
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          600,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          675,
+          [
+            "a",
+            "p2"
+          ]
+        ],
+        "A03": [
+          630,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A06": [
+          780,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A02": [
+          780,
+          [
+            "a",
+            "p3"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 16.666666666666668,
+        "idle": 210,
+        "makespan": 315,
+        "waiting": 1065,
+        "imbalance": 21.875,
+        "wishes": 5,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.8333333333333333,
+          "idle": 0.9060402684563759,
+          "makespan": 0.6911764705882353,
+          "waiting": 0.8259803921568627,
+          "imbalance": 0.78125
+        },
+        "score": 76.22549019607843
+      },
+      "states": 119,
+      "status": "feasible",
+      "elapsed": 0.005477481999605516,
+      "restarts": 16
+    },
+    {
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          600,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          675,
+          [
+            "a",
+            "p2"
+          ]
+        ],
+        "A03": [
+          630,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A06": [
+          780,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A02": [
+          780,
+          [
+            "a",
+            "p3"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 16.666666666666668,
+        "idle": 210,
+        "makespan": 315,
+        "waiting": 1065,
+        "imbalance": 21.875,
+        "wishes": 5,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.8333333333333333,
+          "idle": 0.9060402684563759,
+          "makespan": 0.6911764705882353,
+          "waiting": 0.8259803921568627,
+          "imbalance": 0.78125
+        },
+        "score": 76.22549019607843
+      },
+      "states": 126,
+      "status": "feasible",
+      "elapsed": 0.007415184999899793,
+      "restarts": 17
+    },
+    {
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          600,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          675,
+          [
+            "a",
+            "p2"
+          ]
+        ],
+        "A03": [
+          630,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A06": [
+          780,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A02": [
+          780,
+          [
+            "a",
+            "p3"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 16.666666666666668,
+        "idle": 210,
+        "makespan": 315,
+        "waiting": 1065,
+        "imbalance": 21.875,
+        "wishes": 5,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.8333333333333333,
+          "idle": 0.9060402684563759,
+          "makespan": 0.6911764705882353,
+          "waiting": 0.8259803921568627,
+          "imbalance": 0.78125
+        },
+        "score": 76.22549019607843
+      },
+      "states": 133,
+      "status": "feasible",
+      "elapsed": 0.006944190000012895,
+      "restarts": 18
+    },
+    {
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          600,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          675,
+          [
+            "a",
+            "p2"
+          ]
+        ],
+        "A03": [
+          630,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A06": [
+          780,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A02": [
+          780,
+          [
+            "a",
+            "p3"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 16.666666666666668,
+        "idle": 210,
+        "makespan": 315,
+        "waiting": 1065,
+        "imbalance": 21.875,
+        "wishes": 5,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.8333333333333333,
+          "idle": 0.9060402684563759,
+          "makespan": 0.6911764705882353,
+          "waiting": 0.8259803921568627,
+          "imbalance": 0.78125
+        },
+        "score": 76.22549019607843
+      },
+      "states": 140,
+      "status": "feasible",
+      "elapsed": 0.007063047999963601,
+      "restarts": 19
+    },
+    {
+      "plan": {
+        "A01": [
+          480,
+          [
+            "a",
+            "p1"
+          ]
+        ],
+        "A05": [
+          600,
+          [
+            "a",
+            "p3"
+          ]
+        ],
+        "A04": [
+          675,
+          [
+            "a",
+            "p2"
+          ]
+        ],
+        "A03": [
+          630,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A06": [
+          780,
+          [
+            "b",
+            "p1"
+          ]
+        ],
+        "A02": [
+          780,
+          [
+            "a",
+            "p3"
+          ]
+        ]
+      },
+      "metrics": {
+        "count": 6,
+        "required": 6,
+        "priority": 12,
+        "deviation": 16.666666666666668,
+        "idle": 210,
+        "makespan": 315,
+        "waiting": 1065,
+        "imbalance": 21.875,
+        "wishes": 5,
+        "wish_total": 6,
+        "occupied": 330,
+        "free": 1905,
+        "utilization": 14.765100671140939,
+        "normalized": {
+          "count": 1,
+          "required": 1,
+          "priority": 1,
+          "deviation": 0.8333333333333333,
+          "idle": 0.9060402684563759,
+          "makespan": 0.6911764705882353,
+          "waiting": 0.8259803921568627,
+          "imbalance": 0.78125
+        },
+        "score": 76.22549019607843
+      },
+      "states": 149,
+      "status": "feasible",
+      "elapsed": 0.006848496999737108,
+      "restarts": 20
+    }
+  ]
+}
